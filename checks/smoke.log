@@ -1,0 +1,15 @@
+POST / 201 {"id":1,"title":"Smoke","description":"","status":"todo","priority":2,"completedAt":null}
+GET /1 200 {"id":1,"title":"Smoke","description":"","status":"todo","priority":2,"completedAt":null}
+PUT /1 200 {"id":1,"title":"Updated","description":"d","status":"doing","priority":3,"completedAt":null}
+GET /1 200 {"id":1,"title":"Updated","description":"d","status":"doing","priority":3,"completedAt":null}
+PATCH /1 200 {"id":1,"title":"Updated","description":"d","status":"doing","priority":1,"completedAt":null}
+GET /1 200 {"id":1,"title":"Updated","description":"d","status":"doing","priority":1,"completedAt":null}
+PATCH /1/complete 200 {"id":1,"title":"Updated","description":"d","status":"done","priority":1,"completedAt":"2026-12-28T18:39:44.507Z"}
+GET /1 200 {"id":1,"title":"Updated","description":"d","status":"done","priority":1,"completedAt":"2026-12-28T18:39:44.507Z"}
+PATCH /1/complete 200 {"id":1,"title":"Updated","description":"d","status":"done","priority":1,"completedAt":"2026-12-28T18:39:44.507Z"}
+PATCH /1 400 {"message":"Название: от 1 до 100 символов.","error":"Bad Request","statusCode":400}
+GET /999999 404 {"message":"Задача не найдена.","error":"Not Found","statusCode":404}
+Persistence verified via subsequent process restart below.
+SQLite restart persistence: PASS
+{"message":"Не удалось загрузить задачу.","error":"Internal Server Error","statusCode":500}
+500

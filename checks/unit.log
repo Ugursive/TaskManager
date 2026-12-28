@@ -1,0 +1,15 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> task-manager-rgr@1.0.0 test
+> jest --runInBand
+
+PASS server/src/weather/controller.spec.ts
+PASS server/src/tasks/service.spec.ts
+PASS client/src/features/tasks/api.spec.ts
+PASS client/src/features/tasks/model.spec.ts
+
+Test Suites: 4 passed, 4 total
+Tests:       17 passed, 17 total
+Snapshots:   0 total
+Time:        4.981 s
+Ran all test suites.
