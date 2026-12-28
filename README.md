@@ -21,13 +21,6 @@ npm run build
 Для Linux при необходимости: npx playwright install --with-deps chromium.
 Перед E2E остановить уже запущенный npm run dev: тесты сами поднимают сервер с временной БД в памяти.
 
-## Защита за минуту
-1. Создать задачу (название, описание, приоритет) → сохранить.
-2. Нажать «Завершить» → статус «Выполнено» и дата.
-3. Обновить страницу → результат остаётся в SQLite.
-4. Показать server/src/tasks/service.ts, client/src/features/tasks/hooks.ts и тесты.
-5. Показать npm test, npm run test:e2e и npm run typecheck.
-
 ## HTTP (лабораторная 9)
 POST /api/tasks: {"title":"Пример","description":"","status":"todo","priority":2}
 GET /api/tasks и GET /api/tasks/1
